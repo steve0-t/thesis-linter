@@ -1,0 +1,15 @@
+# Illustrative policy for this small fixture
+min_sources = 1
+min_words = 15
+min_characters = 50
+allowed_citations = ["textcite", "parencite"]
+count_whitespace = false
+# min_pages = 2
+# page_range = [2, 3]
+
+[aliases]
+thesisref = "ref"
+strong = "textbf"
+
+[severity]
+TL102 = "error"

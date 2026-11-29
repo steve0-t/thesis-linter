@@ -1,5 +1,5 @@
 {
-  description = "Chat app env";
+  description = "Development shell for thesis-lint";
 
   inputs = {
     nixpkgs.url = "nixpkgs/nixos-26.05";
@@ -37,6 +37,7 @@
         pkg-config
         mkcert
         clippy
+        poppler-utils
       ];
     };
   };
